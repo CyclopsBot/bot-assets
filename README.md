@@ -1,6 +1,6 @@
 # bot-assets
 
-Attribution banners for Threebot's Bots, shown at the top of pull requests and comments a Bot writes on Trashcan's behalf.
+Attribution banners for Threebot's Bots. A Bot's pull request description ends with its banner, with nothing after it; comments carry no banner. The monorepo's `Bot attribution` check holds PRs to this, as AGENTS.md describes under "Bot attribution".
 
 Each Bot has a folder named by its slug, holding `signature-light.svg` and `signature-dark.svg`. Link them with a `<picture>` so GitHub shows the one that matches the reader's theme:
 
